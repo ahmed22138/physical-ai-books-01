@@ -14,10 +14,10 @@ const config = {
 
   // Set the production url of your site here
   // url: "https://humanoids-ai-book.vercel.app",
-  url: 'https://your-username.github.io',
+  url: 'https://physical-ai-books-01.vercel.app/',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/ai-textbook/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
@@ -45,14 +45,14 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/your-username/ai-textbook/tree/main/',
+            'https://github.com/your-username/tree/main/',
         },
         blog: {
           showReadingTime: true,
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/your-username/ai-textbook/tree/main/',
+            'https://github.com/your-username/tree/main/',
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -80,7 +80,7 @@ const config = {
             label: 'Book',
           },
           {
-            href: 'https://github.com/your-username/ai-textbook',
+            href: 'https://github.com/your-username',
             label: 'GitHub',
             position: 'right',
           },
@@ -94,15 +94,15 @@ const config = {
       //       items: [
       //         {
       //           label: 'Introduction',
-      //           to: '/ai-textbook/docs/intro',
+      //           to: '/docs/intro',
       //         },
       //         {
       //           label: 'Week 1: Embodied AI',
-      //           to: '/ai-textbook/docs/introduction/week-1-embodied-ai',
+      //           to: '/docs/introduction/week-1-embodied-ai',
       //         },
       //         {
       //           label: 'All Modules',
-      //           to: '/ai-textbook/docs',
+      //           to: '/docs',
       //         },
       //       ],
       //     },
@@ -111,7 +111,7 @@ const config = {
       //       items: [
       //         {
       //           label: 'GitHub Repository',
-      //           href: 'https://github.com/your-username/ai-textbook',
+      //           href: 'https://github.com/your-username/',
       //         },
       //         {
       //           label: 'Docusaurus',
@@ -124,11 +124,11 @@ const config = {
       //       items: [
       //         {
       //           label: 'Documentation',
-      //           to: '/ai-textbook/docs/intro',
+      //           to: '/docs/intro',
       //         },
       //         {
       //           label: 'Contact',
-      //           href: 'https://github.com/your-username/ai-textbook/issues',
+      //           href: 'https://github.com/your-username/issues',
       //         },
       //       ],
       //     },
